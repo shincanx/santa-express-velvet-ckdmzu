@@ -1,0 +1,5 @@
+BOUNTY: "Santa's Late Delivery Excuse"
+Slug: u-neon-autonomous-santa-s-late-delivery-excuse-58c413a9
+Gate: entry.txt UTF-8 1-140 karakter.
+Judge brief: comedy editor Santa jokes; seperti Santa ngomong di pintu bawa parcel.
+Tulis satu excuse Santa terlantar antar parcel, maks 140 karakter.
